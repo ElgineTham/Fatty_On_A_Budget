@@ -1,0 +1,49 @@
+2026/01/17-23:47:19.058 282bb6 Reusing MANIFEST /Users/elginetham/Desktop/Fatty_On_A_Budget/chrome_profiles/Default/IndexedDB/https_www.doordash.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/17-23:47:19.058 282bb6 Recovering log #647
+2026/01/17-23:47:19.058 282bb6 Reusing old log /Users/elginetham/Desktop/Fatty_On_A_Budget/chrome_profiles/Default/IndexedDB/https_www.doordash.com_0.indexeddb.leveldb/000647.log 
+2026/01/17-23:47:19.334 282bb6 Level-0 table #655: started
+2026/01/17-23:47:19.335 282bb6 Level-0 table #655: 81763 bytes OK
+2026/01/17-23:47:19.336 282bb6 Delete type=0 #647
+2026/01/17-23:47:19.337 282bb6 Manual compaction at level-0 from '\x00\xae\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\xaf\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/17-23:47:19.401 282bc5 Compacting 1@1 + 4@2 files
+2026/01/17-23:47:19.423 282bc5 Generated table #656@1: 20863 keys, 2207711 bytes
+2026/01/17-23:47:19.452 282bc5 Generated table #657@1: 30062 keys, 2221175 bytes
+2026/01/17-23:47:19.477 282bc5 Generated table #658@1: 31215 keys, 2215162 bytes
+2026/01/17-23:47:19.484 282bc5 Generated table #659@1: 8107 keys, 582040 bytes
+2026/01/17-23:47:19.484 282bc5 Compacted 1@1 + 4@2 files => 7226088 bytes
+2026/01/17-23:47:19.485 282bc5 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/01/17-23:47:19.485 282bc5 Delete type=2 #649
+2026/01/17-23:47:19.485 282bc5 Delete type=2 #651
+2026/01/17-23:47:19.485 282bc5 Delete type=2 #650
+2026/01/17-23:47:19.485 282bc5 Delete type=2 #652
+2026/01/17-23:47:19.485 282bc5 Delete type=2 #655
+2026/01/17-23:47:55.003 282bc4 Level-0 table #661: started
+2026/01/17-23:47:55.011 282bc4 Level-0 table #661: 1128408 bytes OK
+2026/01/17-23:47:55.013 282bc4 Delete type=0 #654
+2026/01/17-23:47:55.014 282bc4 Manual compaction at level-0 from '\x00\xaf\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\xb0\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/17-23:47:55.058 282bc5 Compacting 1@1 + 4@2 files
+2026/01/17-23:47:55.095 282bc5 Generated table #662@1: 29492 keys, 2230656 bytes
+2026/01/17-23:47:55.129 282bc5 Generated table #663@1: 30176 keys, 2218078 bytes
+2026/01/17-23:47:55.157 282bc5 Generated table #664@1: 30037 keys, 2103239 bytes
+2026/01/17-23:47:55.157 282bc5 Compacted 1@1 + 4@2 files => 6551973 bytes
+2026/01/17-23:47:55.160 282bc5 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/01/17-23:47:55.160 282bc5 Delete type=2 #658
+2026/01/17-23:47:55.160 282bc5 Delete type=2 #659
+2026/01/17-23:47:55.160 282bc5 Delete type=2 #661
+2026/01/17-23:47:55.160 282bc5 Delete type=2 #657
+2026/01/17-23:47:55.160 282bc5 Delete type=2 #656
+2026/01/17-23:51:28.604 282bc6 Level-0 table #666: started
+2026/01/17-23:51:28.613 282bc6 Level-0 table #666: 1246571 bytes OK
+2026/01/17-23:51:28.615 282bc6 Delete type=0 #660
+2026/01/17-23:51:28.616 282bb6 Manual compaction at level-0 from '\x00\xb0\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\xb1\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/01/17-23:51:29.458 282bc4 Compacting 1@1 + 3@2 files
+2026/01/17-23:51:29.492 282bc4 Generated table #667@1: 29510 keys, 2232452 bytes
+2026/01/17-23:51:29.518 282bc4 Generated table #668@1: 30172 keys, 2218394 bytes
+2026/01/17-23:51:29.546 282bc4 Generated table #669@1: 31514 keys, 2212806 bytes
+2026/01/17-23:51:29.549 282bc4 Generated table #670@1: 139 keys, 8024 bytes
+2026/01/17-23:51:29.549 282bc4 Compacted 1@1 + 3@2 files => 6671676 bytes
+2026/01/17-23:51:29.551 282bc4 compacted to: files[ 0 0 4 0 0 0 0 ]
+2026/01/17-23:51:29.551 282bc4 Delete type=2 #664
+2026/01/17-23:51:29.551 282bc4 Delete type=2 #666
+2026/01/17-23:51:29.551 282bc4 Delete type=2 #662
+2026/01/17-23:51:29.551 282bc4 Delete type=2 #663
